@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi 👋, I'm Dakshesh
 
-<!--
-**dkxshdev/dkxshdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 1st Year CSE Student  
+💻 Learning C++, DSA & Web Development  
+🚀 Passionate about building projects and improving problem-solving skills  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- C++
+- HTML, CSS (Beginner)
+- JavaScript (Learning)
+- Data Structures (Beginner)
+
+---
+
+## 📚 Currently Learning
+- Data Structures & Algorithms  
+- Web Development  
+- Git & GitHub  
+
+---
+
+## 📌 Projects
+- 🔹 C++ Programs (Loops, Arrays, Sorting)
+- 🔹 Mini Projects (Calculator, Quiz App - Coming Soon)
+- 🔹 Portfolio Website (In Progress)
+
+---
+
+## 🎯 Goals
+- Improve coding skills 💻  
+- Build real-world projects 🚀  
+- Crack internships 🎯  
+
+---
+
+## 🔗 Connect with me
+- GitHub: https://github.com/dkxshdev
+
+---
+
+⭐ *“Consistency is more important than perfection”*
